@@ -4,13 +4,9 @@
     <TargetFrameworks>$(TargetFrameworks);net48</TargetFrameworks>
   </PropertyGroup>
 
-  <PropertyGroup Condition=" '$(TargetFramework)' == 'net48' ">
-    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
-  </PropertyGroup>
-
   <ItemGroup>
-    <PackageReference Include="SourceGear.sqlite3" Version="3.55.0" />
-    <PackageReference Include="System.Data.SQLite.EF6" Version="2.0.3" />
+    <PackageReference Include="SourceGear.sqlite3" />
+    <PackageReference Include="System.Data.SQLite.EF6" />
   </ItemGroup>
 
   <ItemGroup>

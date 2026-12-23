@@ -3,11 +3,17 @@
   <PropertyGroup>
     <AnalysisMode>All</AnalysisMode>
     <AssemblyOriginatorKeyFile>..\..\NeinLinq.snk</AssemblyOriginatorKeyFile>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
     <LangVersion>Latest</LangVersion>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <Nullable>Enable</Nullable>
     <SignAssembly>true</SignAssembly>
     <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
     <VersionPrefix>7.5.0</VersionPrefix>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
 
   <ItemGroup>
