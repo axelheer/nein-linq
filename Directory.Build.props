@@ -2,8 +2,11 @@
 
   <PropertyGroup>
     <AnalysisMode>All</AnalysisMode>
+    <AssemblyOriginatorKeyFile>..\..\NeinLinq.snk</AssemblyOriginatorKeyFile>
     <LangVersion>Latest</LangVersion>
     <Nullable>Enable</Nullable>
+    <SignAssembly>true</SignAssembly>
+    <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
     <VersionPrefix>7.5.0</VersionPrefix>
   </PropertyGroup>
 
@@ -16,10 +19,5 @@
     <Using Include="System.Threading" />
     <Using Include="System.Threading.Tasks" />
   </ItemGroup>
-
-  <PropertyGroup>
-    <AssemblyOriginatorKeyFile>$(MSBuildThisFileDirectory)nein-linq.snk</AssemblyOriginatorKeyFile>
-    <SignAssembly>true</SignAssembly>
-  </PropertyGroup>
 
 </Project>

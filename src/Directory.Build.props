@@ -1,16 +1,54 @@
 <Project>
 
-  <Import Project="..\build.props" />
-  <Import Project="..\pack.props" />
+  <Import Project="..\Directory.Build.props" />
 
   <PropertyGroup>
     <DefaultNamespace>NeinLinq</DefaultNamespace>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(DETERMINISTIC_BUILD)' == 'true' ">
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Authors>Axel Heer</Authors>
+    <Copyright>Copyright © 2014-2026 Axel Heer</Copyright>
+    <Description>NeinLinq provides helpful extensions for using LINQ providers such as Entity
+      Framework that support only a minor subset of .NET functions, reusing functions, rewriting
+      queries, even making them null-safe, and building dynamic queries using translatable
+      predicates and selectors.
+
+      To support different LINQ implementations, the following flavours are available. Choose at
+      least one.
+
+      - Use NeinLinq for plain LINQ queries
+      - Use NeinLinq.EntityFramework for Entity Framework 6 LINQ queries
+      - Use NeinLinq.EntityFrameworkCore for Entity Framework Core LINQ queries</Description>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageIcon>icon.jpg</PackageIcon>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>http://nein.tech/nein-linq</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReleaseNotes>Added explicit support for .NET 11.</PackageReleaseNotes>
+    <PackageTags>LINQ;EF;IX</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
     <InternalsVisibleTo Include="$(AssemblyName).Tests" Key="0024000004800000940000000602000000240000525341310004000001000100C15396DF25083FE3CE251F568BF4C65F850A2ADC85192A6C6FAC7B3E0A9F4260378725066092881629B304C0838A0A86285AE646ED725A13437D26D70EB0AE4C188DF439FD9C289A8CD22AAAB56A2967F896377D208A81A8833EC62F76DA1A02476F9C4DD46799D2E3761EEF995F4DACC4A5EA6C1625BE016AD802D4CDA2F7BF" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.101" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\icon.jpg" Pack="true" PackagePath="\" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 
 </Project>

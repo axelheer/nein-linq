@@ -1,5 +1,4 @@
-is_global = true
+[*.cs]
 
 # Use 'ArgumentNullException.ThrowIfNull' instead
 dotnet_diagnostic.CA1510.severity = none
-

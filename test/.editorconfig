@@ -1,4 +1,4 @@
-is_global = true
+[*.cs]
 
 # Identifiers should not contain underscores
 dotnet_diagnostic.CA1707.severity = none
