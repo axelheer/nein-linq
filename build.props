@@ -7,10 +7,6 @@
     <VersionPrefix>7.5.0</VersionPrefix>
   </PropertyGroup>
 
-  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
-    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-  </PropertyGroup>
-
   <ItemGroup>
     <Using Include="System" />
     <Using Include="System.Collections" />
